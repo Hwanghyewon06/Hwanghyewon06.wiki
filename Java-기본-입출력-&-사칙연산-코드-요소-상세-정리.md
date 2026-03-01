@@ -1,8 +1,7 @@
 # Java 기본 입출력 & 사칙연산 코드 요소 상세 정리
 
----
-
-## 1. public static void main(String[] args)
+```
+1. public static void main(String[] args)
 
 Java 프로그램의 시작 메서드이다.
 JVM(Java Virtual Machine)은 프로그램 실행 시 반드시 이 메서드를 찾아 호출한다.
@@ -26,8 +25,7 @@ JVM(Java Virtual Machine)은 프로그램 실행 시 반드시 이 메서드를 
 
 이 형태는 변경할 수 없다.
 
----
-
+```
 ## 2. throws Exception
 
 - readLine()과 같은 입출력 메서드는 실행 중 오류가 발생할 수 있기 때문에 -자바 문법상 반드시 예외 처리가 필요하다.
